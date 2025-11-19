@@ -41,6 +41,15 @@ gru_model.eval()
 app = FastAPI(title="Aimbot & Macro Detector")
 
 
+@app.get("/")
+def root():
+    return {
+        "message": "Aimbot/Macro detection API",
+        "predict_endpoint": "/predict",
+        "docs": "/docs",
+    }
+
+
 @app.post("/predict")
 def predict(trace: TraceRequest):
     # Build array
