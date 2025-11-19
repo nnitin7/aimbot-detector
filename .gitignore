@@ -1,0 +1,12 @@
+# Environments and caches
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Data and artifacts
+data/
+artifacts/
+
+# UI build cache
+.streamlit/
